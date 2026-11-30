@@ -1,0 +1,34 @@
+@font-face {
+  font-family: "GameHan";
+  src: url("/fonts/game-han.woff2") format("woff2");
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0-4E24, U+4E26-706A, U+706C-70DE, U+70E0-7980, U+7982-10FFFF;
+}
+
+@font-face {
+  font-family: "GameHan";
+  src: url("/fonts/game-han-extra.woff2") format("woff2");
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+4E25, U+706B, U+70DF, U+7981;
+}
+
+html,
+body,
+#game {
+  margin: 0;
+  width: 100%;
+  height: 100%;
+  background: #cfc4ae;
+  overflow: hidden;
+  touch-action: none;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+body {
+  font-family: "GameHan", "WenQuanYi Micro Hei", "Noto Sans SC", "Droid Sans Fallback", sans-serif;
+}
